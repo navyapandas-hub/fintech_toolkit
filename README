@@ -1,4 +1,4 @@
-#appy.py
+#app.py
 
 import streamlit as st
 from urllib.parse import urlparse
